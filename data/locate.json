@@ -1,0 +1,15 @@
+{
+  "delivery_area": {
+    "active": true,
+    "type": "radius",
+    "radius": 1.5,
+    "store_location": {
+      "lat": 35.634368,
+      "lon": 51.389784
+    },
+    "cities": [
+      "تهران",
+      "مشهد"
+    ]
+  }
+}
